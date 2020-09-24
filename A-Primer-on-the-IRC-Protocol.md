@@ -12,15 +12,16 @@ The following section will attempt to guide new users on the establishing a conn
 
 In order to establish a connection with an IRC server, we need to know a few basic details about the target IRC service.
 
-*   __Host Address__: This is typically the _IP Address_ or _URL_ provided by the service provider.
+*   __Host Address__: This is typically the _IP Address_ or _URL_ provided by the service provider. One of the most popular free and public services include the [Freenode](https://freenode.net/) and is the default server of `kirc`.  It’s important to note that all messages sent or received on a Freenode Server are in public domain and accessible to anyone (e.g. https://freenode.logbot.info/).
 *   __Port Number__: The physical port address to which the server uses to connect. By default, most IRC servers use `6697`.
-*   __Required Authentication Method__: Some services may require you to register for access credentials before making your initial connection.    In most cases, this can than be passed to the client as arguments:
+*   __Required Authentication Method__: Some services may require you to register for access credentials before making your initial connection.    In most cases, this can than be passed to the client as command arguments (e.g `-u` or `-k`). 
+*   __Nickname__: In most cases, a nickname is required and must be passed to the IRC server before the access to credentials. Typically, it does not matter which nickname the user chooses as this can be changed later once a connection has been established.
 
-    ```
-    kirc -u <username> -k <password>
-    ```
+Once the above information has been obtained, open a new command line terminal window or shell and enter the following:
 
-*   __Nickname__: In most cases, the a nickname must be passed to the IRC server before the access to credentials.
+```
+
+```
 
 ## Sending Your First Message(s)
 
