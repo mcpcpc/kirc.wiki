@@ -29,7 +29,7 @@ If you would like to connect to the _Freenode_ IRC server without specifying cre
 kirc -n kircbot
 ```
 
-__Note__: To close the connection and exit `kirc`, type `/quit` And press the _RETURN_ or _ENTER_ key. 
+__Note__: To close the current server connection and exit `kirc`, type `/quit` And press the _RETURN_ or _ENTER_ key. 
 
 Upon a successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
 
