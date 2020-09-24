@@ -23,11 +23,11 @@ Once the above information has been obtained, the IRC client can be launched. Th
 kirc -s irc.freenode.net -p 6697 -n kircbot  -u kircbot -k sesame
 ```
 
-Open successful connection, many of lines should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at lead read the server’s __rules and policies__.
+Open successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
 
 ## Joining Additional Channels
 
-
+A channel is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
 
 ## Sending Your First Message(s)
 
