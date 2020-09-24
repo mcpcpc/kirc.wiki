@@ -27,7 +27,7 @@ Upon a successful connection, _many_ of lines of text should be printed to the t
 
 ## Joining Additional Channels
 
-A channel is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
+A __channel__ is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
 
 ## Sending Your First Message(s)
 
