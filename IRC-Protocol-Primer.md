@@ -23,7 +23,7 @@ Once the above information has been obtained, the IRC client can be launched. Th
 kirc -s irc.freenode.net -p 6697 -n kircbot -u kircbot -k sesame
 ```
 
-If you would like to connect to the __Freenode__ IRC server without specifying credentials (e.g. have not registered), then you can do so with the following command (remember to replace `kircbot` with a nickname of your choosing):
+If you would like to connect to the _Freenode_ IRC server without specifying credentials (e.g. have not registered), then you can do so with the following command (remember to replace `kircbot` with a nickname of your choosing):
 
 ```shell 
 kirc -n kircbot
