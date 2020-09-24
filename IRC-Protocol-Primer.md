@@ -23,7 +23,7 @@ Once the above information has been obtained, the IRC client can be launched. Th
 kirc -s irc.freenode.net -p 6697 -n kircbot  -u kircbot -k sesame
 ```
 
-Open successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
+Upon a successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
 
 ## Joining Additional Channels
 
