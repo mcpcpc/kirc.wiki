@@ -17,7 +17,7 @@ In order to establish a connection with an IRC server, we need to know a few bas
 *   __Required Authentication Method__: Some services may require you to register for access credentials before making your initial connection.    In most cases, this can than be passed to the client as command arguments (e.g `-u` or `-k`). For other services, such as Freenode, a username can be registered after the initial connection.
 *   __Nickname__: In most cases, a nickname is required and must be passed to the IRC server before the access to credentials. Typically, it does not matter which nickname the user chooses as this can be changed later once a connection has been established.
 
-Once the above information has been obtained, the IRC client can be launched.  The following line is an example of what this might look like for a _Freenode_ server with registered credentials. 
+Once the above information has been obtained, the IRC client can be launched.  The following line is an example of what this might look like for a _Freenode_ server with registered credentials `kircbot` (as the username) and `sesames` (as the password). 
 
 ```shell
 kirc -s irc.freenode.net -p 6697 -n kircbot  -u kircbot -k sesame
