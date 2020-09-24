@@ -12,8 +12,8 @@ The following section will attempt to guide new users on the establishing a conn
 
 In order to establish a connection with an IRC server, we need to know a few basic details about the target IRC service.
 
-*   __Host Address__: 
-*   __Port Number__: The physical port address to which the server uses to communicate. By default, most IRC servers use `6697`.
+*   __Host Address__: This is typically the _IP Address_ or _URL_ provided by the service provider.
+*   __Port Number__: The physical port address to which the server uses to connect. By default, most IRC servers use `6697`.
 *   __Required Authentication Method__: Some services may require you to register for access credentials before making your initial connection.    In most cases, this can than be passed to the client as arguments (e.g. `kirc -u <username> -k <password>`).
 *   __Nickname__: In most cases, the a nickname must be passed to the IRC server before the access to credentials.
 
