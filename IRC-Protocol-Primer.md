@@ -39,7 +39,7 @@ Optional: To close the current server connection and exit _kirc_, type `/quit` a
 
 A __channel__ is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
 
-In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join.  By default, if no channel is specified using the `-c` argument, _kirc_ will join the __#kirc__ IRC channel, which is one that i created for users to experiment, test out commands and ask questions. 
+In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join.  By default, if no channel is specified using the `-c` argument, _kirc_ will join the __#kirc__ IRC channel, which is one that i created for users to experiment, test out commands and ask me (or other users) questions! 
 
 ### Example
 
