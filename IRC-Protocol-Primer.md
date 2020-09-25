@@ -33,7 +33,7 @@ kirc -n kircbot
 
 Upon a successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
 
-To close the current server connection and exit _kirc_, type `/quit` and press the _RETURN_ or _ENTER_ key. 
+Optional: To close the current server connection and exit _kirc_, type `/quit` and press the _RETURN_ or _ENTER_ key. 
 
 ## Joining Additional Channels
 
