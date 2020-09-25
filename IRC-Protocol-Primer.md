@@ -43,9 +43,9 @@ In the provided example previous section, when we connected to the _Freenode_ IR
 
 ### Example
 
-If you have not yet closed the connection from the previous section, you can try to join additional channels by specifying the `/join <channel> command.  
+If you have not yet closed the connection from the previous section, you can try to join additional channels by specifying the `/join <channel>` command.  
 
-For example, to join the __#perl__ channel on the _Freenode_ IRC server, one could type `/JOIN #perl` and press the _RETURN_ or _ENTER_ key. 
+For example, to join the __#perl__ channel on the _Freenode_ IRC server, one could type `/join #perl` and press the _RETURN_ or _ENTER_ key. 
 
 If the above command was entered correctly, a list of all active users in that channel should be printed to the terminal window and you should start seeing messages being sent to that channel printed to your terminal window.  
  
