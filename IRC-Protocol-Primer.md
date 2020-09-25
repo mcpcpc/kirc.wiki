@@ -6,14 +6,14 @@ The answer to this lies in the _power_ of each IRC Protocol command and the _fle
 
 # Basics
 
-The following section will attempt to guide new users on the establishing a connection with an IRC server, joining additional channels and sending a few messages.  For the sake of simplicity, we will assume that `kirc` is the intended IRC client AND has already been installed by the user (per the `README.md` instructions).
+The following section will attempt to guide new users on the establishing a connection with an IRC server, joining additional channels and sending a few messages.  For the sake of simplicity, we will assume that _kirc_ is the intended IRC client AND has already been installed by the user (per the `README.md` instructions).
 
 ## Establishing a Connection
 
 In order to establish a connection with an IRC server, we need to know a few basic details about the target IRC service.
 
 *   __Host Address__: This is typically the _IP Address_ or _URL_ provided by the service provider. One of the most popular free services include the [Freenode](https://freenode.net/), which happens is the default IRC server of `kirc`.  It’s important to note that all messages sent or received on a __Freenode__ server are in public domain and accessible by anyone (e.g. https://freenode.logbot.info/).
-*   __Port Number__: The physical numeric port address to which the client uses to connect to the server. By default, most IRC servers use `6697`.  Note that this also happens to be the default port of `kirc`.
+*   __Port Number__: The physical numeric port address to which the client uses to connect to the server. By default, most IRC servers use `6697`.  Note that this also happens to be the default port of _kirc_.
 *   __Required Authentication Method__: Some services may require you to register for access credentials before making your initial connection.    In most cases, this can than be passed to the client as command arguments (e.g `-u` or `-k`). For other services, such as Freenode, a username can be registered after the initial connection.
 *   __Nickname__: In most cases, a nickname is required and must be passed to the IRC server before the access to credentials. Typically, it does not matter which nickname the user chooses as this can be changed later once a connection has been established.
 
@@ -33,13 +33,13 @@ kirc -n kircbot
 
 Upon a successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
 
-To close the current server connection and exit `kirc`, type `/quit` and press the _RETURN_ or _ENTER_ key. 
+To close the current server connection and exit _kirc_, type `/quit` and press the _RETURN_ or _ENTER_ key. 
 
 ## Joining Additional Channels
 
 A __channel__ is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
 
-In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join.  By default, if no channel is specified using the `-c` argument, `kirc` will join the __#kirc__ IRC channel, which is one that i created for users to experiment, test out commands and ask questions. 
+In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join.  By default, if no channel is specified using the `-c` argument, _kirc_ will join the __#kirc__ IRC channel, which is one that i created for users to experiment, test out commands and ask questions. 
 
 ### Example
 
