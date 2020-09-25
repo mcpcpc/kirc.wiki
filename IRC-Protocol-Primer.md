@@ -57,7 +57,16 @@ Now comes the “fun” part... sending your first _legitimate_ message! In orde
 /PRIVSMG <channel|nick> :<message>
 ```
 
-Based on the syntax above, note that you can also send private messageS to specific nicknames (so long as you know that user’s nickname).  
+Based on the syntax above, note that you can also send private messages to specific nicknames (so long as you know that user’s nickname).  
+
+### Example 1
+
+Lets say I wanted to send “Hello World!” as a private message to the __#kirc__ channel. One would simply type `/PRIVMSG #kirc :Hello World!`.
+
+### Example 2
+
+Remember how i said aliases were _bad_ in the “Introduction” section? Well, who wants to type “PRIVMSG” with the channel name every time you want to send a message.  Luckily, _kirc_ makes it easier for you and remembers a “default” message channel.
+
 
 ## Learning More Commands
 
@@ -67,4 +76,10 @@ Like any new tool or language, it takes time a practice to be become proficient.
 \HELP
 ```
 
-In order to enquire on the usage of a specific command, you simply add the 
+This should print a list of available server commands to your console.  In order to enquire on the usage of a specific command, you simply “append” the command name after _HELP_.  
+
+For example, if i wanted to learn about the `\NAMES` Function, I could type:
+
+```
+\HELP NAMES
+```
