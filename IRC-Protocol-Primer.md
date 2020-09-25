@@ -17,6 +17,8 @@ In order to establish a connection with an IRC server, we need to know a few bas
 *   __Required Authentication Method__: Some services may require you to register for access credentials before making your initial connection.    In most cases, this can than be passed to the client as command arguments (e.g `-u` or `-k`). For other services, such as Freenode, a username can be registered after the initial connection.
 *   __Nickname__: In most cases, a nickname is required and must be passed to the IRC server before the access to credentials. Typically, it does not matter which nickname the user chooses as this can be changed later once a connection has been established.
 
+### Example
+
 Once the above information has been obtained, the IRC client can be launched. The following line is an example of what this might look like for a _Freenode_ IRC server with registered credentials `kircbot` (as the username) and `sesame` (as the password). 
 
 ```shell
@@ -38,6 +40,8 @@ To close the current server connection and exit `kirc`, type `/quit` and press t
 A __channel__ is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
 
 In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join.  By default, if no channel is specified using the `-c` argument, `kirc` will join the __#kirc__ IRC channel, which is one that i created for users to experiment, test out commands and ask questions. 
+
+### Example
 
 If you have not yet closed the connection from the previous section, you can try to join additional channels by specifying the `/join <channel> command.  
 
