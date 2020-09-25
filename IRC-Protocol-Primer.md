@@ -41,13 +41,12 @@ Optional: To close the current server connection and exit _kirc_, type `/QUIT` a
 
 A __channel__ is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
 
-In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join.  By default, if no channel is specified using the `-c` argument, _kirc_ will join the __#kirc__ IRC channel, which is one that i created for users to experiment, test out commands and ask me (or other users) questions! 
-
 ### Example
 
-If you have not yet closed the connection from the previous section, you can try to join additional channels by specifying the `/JOIN <channel>` command.  
+In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join. In this example, we will try to connect to the _#kirc_ channel, which is one that I created for new users to experiment with, practice and ask me (or other users) questions!
 
-For example, to join the __#perl__ channel on the _Freenode_ IRC server, one could type `/JOIN #perl` and press the _RETURN_ or _ENTER_ key. Note that if this command was entered correctly, a list of all active users in that channel should be printed to the terminal window and you should start seeing messages being sent to that channel printed to your terminal window.  
+*   If you have not yet closed the connection from the previous section, you can try to join additional channels by specifying the `/JOIN <channel>` command. For example, to join the __#kirc__ channel on the _Freenode_ IRC server, one could type `/JOIN #kirc` and press the _RETURN_ or _ENTER_ key. 
+*   Note that if this command was entered correctly, a list of all active users in that channel should be printed to the terminal window and you should start seeing messages being sent to that channel printed to your terminal window.  
  
 ## Sending Your First Message(s)
 
