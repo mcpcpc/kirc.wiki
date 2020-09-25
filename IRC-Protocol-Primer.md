@@ -31,13 +31,19 @@ kirc -n kircbot
 
 Upon a successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
 
-To close the current server connection and exit `kirc`, type `/quit` And press the _RETURN_ or _ENTER_ key. 
+To close the current server connection and exit `kirc`, type `/quit` and press the _RETURN_ or _ENTER_ key. 
 
 ## Joining Additional Channels
 
 A __channel__ is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
 
-In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join.  By default, if no channel is specified using the `-c` argument, `kirc` will join the __#kirc__ IRC channel, which is one that i created for users to experiment, test out commands and ask questions.
+In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join.  By default, if no channel is specified using the `-c` argument, `kirc` will join the __#kirc__ IRC channel, which is one that i created for users to experiment, test out commands and ask questions. 
+
+If you have not yet closed the connection from the previous section, you can try to join additional channels by specifying the `/join <channel> command.  
+
+For example, to join the __#perl__ channel on the _Freenode_ IRC server, one could type `/JOIN #perl` and press the _RETURN_ or _ENTER_ key. 
+
+If the above command was entered correctly, a list of all active users in that channel should be printed to the terminal window and you should start seeing messages being sent to that channel printed to your terminal window.  
  
 ## Sending Your First Message(s)
 
