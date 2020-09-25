@@ -33,9 +33,8 @@ If you would like to connect to the _Freenode_ IRC server without specifying cre
 kirc -n kircbot
 ```
 
-Upon a successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
-
-Optional: To close the current server connection and exit _kirc_, type `/QUIT` and press the _RETURN_ or _ENTER_ key. 
+*  Upon a successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
+*  Optional: To close the current server connection and exit _kirc_, type `/QUIT` and press the _RETURN_ or _ENTER_ key. 
 
 ## Joining Additional Channels
 
