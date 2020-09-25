@@ -65,7 +65,11 @@ Lets say I wanted to send “Hello World!” as a private message to the __#kirc
 
 ### Example 2
 
-Remember how i said aliases were _bad_ in the “Introduction” section? Well, who wants to type “PRIVMSG” with the channel name every time you want to send a message.  Luckily, _kirc_ makes it easier for you and remembers a “default” message channel.
+Remember how i said aliases were _bad_ in the Introduction? Well, who wants to type “PRIVMSG” with the channel name every time you want to send a message! Luckily, _kirc_ does contain few aliases to make life easier. It also remembers a “default” message channel, so you don’t have to type it in every time.
+
+*   To discover the current saved message channel, type `\?` and press the _RETURN_ or _ENTER_ key. This should print the current channel that all messages are sent to by default.
+*   To update the current saved message channel, type `\#<channel>` and press the _RETURN_ or _ENTER_ key. Remember to replace `<channel>` with the name of the channel you would like to send private messages to by default.
+*   To use the private message alias, simply type your message and press the _RETURN_ or _ENTER_ key!
 
 
 ## Learning More Commands
