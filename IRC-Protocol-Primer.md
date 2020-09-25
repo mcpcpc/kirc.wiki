@@ -35,7 +35,7 @@ kirc -n kircbot
 
 Upon a successful connection, _many_ of lines of text should be printed to the terminal window. While it’s not important to read all of these lines, everyone should at least review the server’s __rules and policies__.
 
-Optional: To close the current server connection and exit _kirc_, type `/quit` and press the _RETURN_ or _ENTER_ key. 
+Optional: To close the current server connection and exit _kirc_, type `/QUIT` and press the _RETURN_ or _ENTER_ key. 
 
 ## Joining Additional Channels
 
@@ -45,10 +45,26 @@ In the provided example previous section, when we connected to the _Freenode_ IR
 
 ### Example
 
-If you have not yet closed the connection from the previous section, you can try to join additional channels by specifying the `/join <channel>` command.  
+If you have not yet closed the connection from the previous section, you can try to join additional channels by specifying the `/JOIN <channel>` command.  
 
-For example, to join the __#perl__ channel on the _Freenode_ IRC server, one could type `/join #perl` and press the _RETURN_ or _ENTER_ key. Note that if this command was entered correctly, a list of all active users in that channel should be printed to the terminal window and you should start seeing messages being sent to that channel printed to your terminal window.  
+For example, to join the __#perl__ channel on the _Freenode_ IRC server, one could type `/JOIN #perl` and press the _RETURN_ or _ENTER_ key. Note that if this command was entered correctly, a list of all active users in that channel should be printed to the terminal window and you should start seeing messages being sent to that channel printed to your terminal window.  
  
 ## Sending Your First Message(s)
 
-(wip)
+Now comes the “fun” part... sending your first _legitimate_ message! In order to send a message it’s important to understand the command structure.  To send a message to a specific channel, one needs to simply use the __Private Message__ or `PRIVMSG` command. This command uses the the following syntax:
+
+```
+/PRIVSMG <channel|nick> :<message>
+```
+
+Based on the syntax above, note that you can also send private messageS to specific nicknames (so long as you know that user’s nickname).  
+
+## Learning More Commands
+
+Like any new tool or language, it takes time a practice to be become proficient.  It also never hurts to ask for help. Luckily, most IRC servers have a built-in “help” function, which can be accessed with the following command:
+
+```
+\HELP
+```
+
+In order to enquire on the usage of a specific command, you simply add the 
