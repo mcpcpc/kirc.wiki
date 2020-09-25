@@ -17,7 +17,7 @@ In order to establish a connection with an IRC server, we need to know a few bas
 *   __Required Authentication Method__: Some services may require you to register for access credentials before making your initial connection.    In most cases, this can than be passed to the client as command arguments (e.g `-u` or `-k`). For other services, such as Freenode, a username can be registered after the initial connection.
 *   __Nickname__: In most cases, a nickname is required and must be passed to the IRC server before the access to credentials. Typically, it does not matter which nickname the user chooses as this can be changed later once a connection has been established.
 
-### Example 1
+### Example 1: connecting with registered credentials
 
 Once the above information has been obtained, the IRC client can be launched. The following line is an example of what this might look like for a _Freenode_ IRC server with registered credentials `kircbot` (as the username) and `sesame` (as the password). 
 
@@ -25,7 +25,7 @@ Once the above information has been obtained, the IRC client can be launched. Th
 kirc -s irc.freenode.net -p 6667 -n kircbot -u kircbot -k sesame
 ```
 
-### Example 2
+### Example 2: connecting without registered credentials
 
 If you would like to connect to the _Freenode_ IRC server without specifying credentials (e.g. have not registered), then you can do so with the following command (remember to replace `kircbot` with a nickname of your choosing):
 
@@ -40,7 +40,7 @@ kirc -n kircbot
 
 A __channel__ is a named group of one or more clients which will all receive messages addressed to that channel.  A user (or client) can connect to one or many channels simultaneously.  When a message is received or sent, it is done so in accordance IRC server’s local time and parsed in the priority that which it was received. 
 
-### Example
+### Example 1: joining the #kirc channel
 
 In the provided example previous section, when we connected to the _Freenode_ IRC server without specifying a channel to join. In this example, we will try to connect to the _#kirc_ channel, which is one that I created for new users to experiment with, practice and ask me (or other users) questions!
 
@@ -57,18 +57,17 @@ Now comes the “fun” part... sending your first _legitimate_ message! In orde
 
 Based on the syntax above, note that you can also send private messages to specific nicknames (so long as you know that user’s nickname).  
 
-### Example 1
+### Example 1: sending a private message to the #kirc channel
 
 Lets say I wanted to send “Hello World!” as a private message to the __#kirc__ channel. One would simply type `/PRIVMSG #kirc :Hello World!`.
 
-### Example 2
+### Example 2: using _kirc_ aliases to send a private message
 
 Remember how i said aliases were _bad_ in the Introduction? Well, who wants to type “PRIVMSG” with the channel name every time you want to send a message! Luckily, _kirc_ does contain few aliases to make life easier. It also remembers a “default” message channel, so you don’t have to type it in every time.
 
 *   To discover the current saved message channel, type `\?` and press the _RETURN_ or _ENTER_ key. This should print the current channel that all messages are sent to by default.
 *   To update the current saved message channel, type `\#<channel>` and press the _RETURN_ or _ENTER_ key. Remember to replace `<channel>` with the name of the channel you would like to send private messages to by default.
 *   To use the private message alias, simply type your message and press the _RETURN_ or _ENTER_ key!
-
 
 ## Learning More Commands
 
